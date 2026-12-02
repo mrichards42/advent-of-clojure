@@ -119,3 +119,19 @@
   (part2 example)
   ;; => 1206
   (time (util/run part2)))
+
+;; clojure -X advent-2024.day12/viz
+(require '[advent.viz :as v])
+(defn viz [_]
+  (let [input (util/data)
+        g (parse-input input)
+        colors (map #(v/rgb-mix % "#000000" 0.25)
+                    ["#a6cee3" "#1f78b4" "#b2df8a" "#33a02c" "#fb9a99" "#e31a1c" "#fdbf6f" "#ff7f00" "#cab2d6" "#6a3d9a" "#ffff99" "#b15928"])]
+    (v/run-viz
+     {:buf-size 100}
+     (doseq [[ch coords] g
+             region (contiguous-regions coords)
+             :let [[l t] (first region)
+                   color (nth colors (mod (* l t) (count colors)))]
+             [x y] region]
+       (v/draw-px x y color)))))

@@ -65,3 +65,7 @@
 
 (defn neighbors-4 [pos]
   (map #(move pos %) (vals moves-4)))
+
+(defn manhattan-distance [[x1 y1] [x2 y2]]
+  (+ (abs (- x2 x1))
+     (abs (- y2 y1))))

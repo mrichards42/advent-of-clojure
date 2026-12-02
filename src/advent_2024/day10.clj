@@ -47,3 +47,18 @@
 
 (comment
   (time (util/run part2)))
+
+;; clojure -X advent-2024.day12/viz
+(require '[advent.viz :as v])
+
+(defn viz [_]
+  (let [input (util/data)
+        g (parse-input input)
+        colors (v/rgb-scale "#0000ff" "#00ff00" 10)
+        #_(v/rgb-scale "#eeeeee" "#333333" 10)]
+    (v/run-viz
+     {:buf-size 10000}
+     (doseq [[digit coords] g
+             [x y] coords
+             :let [color (nth colors digit)]]
+       (v/draw-px-2 x y color)))))

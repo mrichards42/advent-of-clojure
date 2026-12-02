@@ -21,9 +21,9 @@
             [advent-2024.day17 :as day17]
             [advent-2024.day18 :as day18]
             [advent-2024.day19 :as day19]
-            #_[advent-2024.day20 :as day20]
+            [advent-2024.day20 :as day20]
             #_[advent-2024.day21 :as day21]
-            #_[advent-2024.day22 :as day22]
+            [advent-2024.day22 :as day22]
             #_[advent-2024.day23 :as day23]
             #_[advent-2024.day24 :as day24]
             #_[advent-2024.day25 :as day25]
@@ -92,3 +92,11 @@
 (deftest day19-test
   (is (= 251 (util/run day19/part1)))
   (is (= 616957151871345 (util/run day19/part2))))
+
+(deftest day20-test
+  (is (= 1381 (util/run day20/part1)))
+  (is (= 982124 (util/run day20/part2))))
+
+(deftest day22-test
+  (is (= 16894083306 (util/run day22/part1)))
+  (is (= 1925 (util/run day22/part2))))
