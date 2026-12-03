@@ -2,7 +2,7 @@
   (:require [clojure.test :refer :all]
             [advent.util :as util]
             [advent-2026.day01 :as day01]
-            #_[advent-2026.day02 :as day02]
+            [advent-2026.day02 :as day02]
             #_[advent-2026.day03 :as day03]
             #_[advent-2026.day04 :as day04]
             #_[advent-2026.day05 :as day05]
@@ -17,3 +17,7 @@
 (deftest day01-test
   (is (= 165807936 (util/run day01/part1)))
   (is (= 302342992 (util/run day01/part2))))
+
+(deftest day02-test
+  (is (= 3585 (util/run day02/part1)))
+  (is (= 5977 (util/run day02/part2))))

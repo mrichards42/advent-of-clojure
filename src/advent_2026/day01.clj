@@ -1,5 +1,3 @@
-;; Template for day namespaces
-
 (ns advent-2026.day01
   "Dusty Shed"
   (:require
