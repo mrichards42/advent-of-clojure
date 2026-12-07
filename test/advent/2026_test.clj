@@ -6,7 +6,7 @@
             [advent-2026.day03 :as day03]
             [advent-2026.day04 :as day04]
             [advent-2026.day05 :as day05]
-            #_[advent-2026.day06 :as day06]
+            [advent-2026.day06 :as day06]
             #_[advent-2026.day07 :as day07]
             #_[advent-2026.day08 :as day08]
             #_[advent-2026.day09 :as day09]
@@ -33,3 +33,7 @@
 (deftest day05-test
   (is (= 24948 (util/run day05/part1)))
   (is (= 37933554 (util/run day05/part2))))
+
+(deftest day06-test
+  (is (= 1352 (util/run day06/part1)))
+  (is (= [34 55] (util/run day06/part2))))
